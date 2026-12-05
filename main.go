@@ -736,7 +736,7 @@ func main() {
 		"utorr.cc":                         true, // ТСПУ
 		"altera.com":                       true, // blocked in RU
 		"videochatplanet.com":              true, // ТСПУ
-		"cdninstagram.com":              	true, // ТСПУ
+
 
 		// ECH (CloudFlare) ТСПУ
 		"icy-veins.com": true,
