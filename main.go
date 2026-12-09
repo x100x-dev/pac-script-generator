@@ -736,6 +736,7 @@ func main() {
 		"utorr.cc":                         true, // ТСПУ
 		"altera.com":                       true, // blocked in RU
 		"videochatplanet.com":              true, // ТСПУ
+		"www.magnific.com":                 true, // blocked in RU
 
 
 		// ECH (CloudFlare) ТСПУ
