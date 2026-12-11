@@ -737,6 +737,7 @@ func main() {
 		"altera.com":                       true, // blocked in RU
 		"videochatplanet.com":              true, // ТСПУ
 		"www.magnific.com":                 true, // blocked in RU
+		"contrado.co.uk":                 	true, // blocked in RU
 
 
 		// ECH (CloudFlare) ТСПУ
