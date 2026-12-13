@@ -739,6 +739,7 @@ func main() {
 		"www.magnific.com":                 true, // blocked in RU
 		"contrado.co.uk":                 	true, // blocked in RU
 		"contrado.com":                 	true, // blocked in RU
+		"cdnbunny.org":              		true, // ТСПУ
 
 
 		// ECH (CloudFlare) ТСПУ
