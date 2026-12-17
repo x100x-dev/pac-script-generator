@@ -741,6 +741,8 @@ func main() {
 		"contrado.com":                 	true, // blocked in RU
 		"cdnbunny.org":              		true, // ТСПУ
 		"www.flaticon.com":                 true, // blocked in RU
+		"id.magnific.com":                 	true, // blocked in RU
+		"duck.ai":                 			true, // blocked in RU
 
 
 		// ECH (CloudFlare) ТСПУ
