@@ -743,6 +743,10 @@ func main() {
 		"www.flaticon.com":                 true, // blocked in RU
 		"id.magnific.com":                 	true, // blocked in RU
 		"duck.ai":                 			true, // blocked in RU
+		"planttext.com":                	true, // Amazon
+		"monica.im":                		true, // Amazon
+		"cliply.space":                		true, // Amazon
+		"0patch.com":                		true, // Amazon
 
 
 		// ECH (CloudFlare) ТСПУ
