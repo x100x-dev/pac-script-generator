@@ -747,6 +747,9 @@ func main() {
 		"monica.im":                		true, // Amazon
 		"cliply.space":                		true, // Amazon
 		"0patch.com":                		true, // Amazon
+		"auc.bidjapan24.com":               true, // Hetzner
+		"iauc.co.jp":                		true, // Amazon
+		"toyota.jp":                		true, // Akamai
 
 
 		// ECH (CloudFlare) ТСПУ
