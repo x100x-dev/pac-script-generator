@@ -750,6 +750,7 @@ func main() {
 		"auc.bidjapan24.com":               true, // Hetzner
 		"iauc.co.jp":                		true, // Amazon
 		"toyota.jp":                		true, // Akamai
+		"download.bitdefender.com":         true, // blocked in RU
 
 
 		// ECH (CloudFlare) ТСПУ
