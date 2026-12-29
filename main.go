@@ -751,6 +751,7 @@ func main() {
 		"iauc.co.jp":                		true, // Amazon
 		"toyota.jp":                		true, // Akamai
 		"download.bitdefender.com":         true, // blocked in RU
+		"auslogics.com":                	true, // Akamai
 
 
 		// ECH (CloudFlare) ТСПУ
